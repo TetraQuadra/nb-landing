@@ -84,7 +84,7 @@ export default async function CityPage({ params }: PageProps) {
     return (
         <div className="items-center justify-items-center w-full">
             <main className="flex flex-col row-start-2 items-center sm:items-start w-full">
-                <SpecialOffer />
+                {/* <SpecialOffer /> */}
                 <CityHero city={city} />
                 <CityMap city={city} />
                 <Features />
